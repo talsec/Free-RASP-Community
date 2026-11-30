@@ -2,9 +2,17 @@
 <img src="visuals/freeRASP.png" width=100%>
 </h1>
 
-![GitHub Repo stars](https://img.shields.io/github/stars/talsec/Free-RASP-Community?color=green) ![GitHub](https://img.shields.io/github/license/talsec/Free-RASP-Community) ![GitHub](https://img.shields.io/github/last-commit/talsec/Free-RASP-Community) ![Publisher](https://img.shields.io/pub/publisher/freerasp) [![42matters](https://42matters.com/badges/sdk-installations/talsec)](https://42matters.com/sdks/android/talsec)
+<p align="center">
+  <a href="https://docs.talsec.app/freerasp/freerasp/integration?utm_source=github"><b>Get started</b></a> ·
+  <a href="https://docs.talsec.app/freerasp/freerasp/introduction?utm_source=github">Docs</a> ·
+  <a href="https://my.talsec.app/?utm_source=github">Talsec Portal</a> ·
+  <a href="https://docs.talsec.app/freerasp/freerasp/whats-new-and-changelog?utm_source=github">Changelog</a> ·
+  <a href="https://docs.talsec.app/appsec-articles?utm_source=github">Articles</a>
+</p>
 
-[<img src="https://assets.42matters.com/badges/2024/04/rising-star.svg?m=04" width="100"/>](https://42matters.com/sdks/android/talsec)
+[![The most widely adopted Runtime App Security SDK globally](https://img.shields.io/badge/%F0%9F%8F%86%20most%20widely%20adopted-Runtime%20App%20Security%20SDK%20globally-1DFEEF?labelColor=1B2336)](https://42matters.com/sdk-analysis/top-security-and-privacy-sdks#talsec) [![Used by 8,000+ apps](https://img.shields.io/badge/Used%20by-8%2C000%2B%20apps-2B7BE4)](https://42matters.com/sdk-analysis/top-security-and-privacy-sdks#talsec) [![Android 6.0+ (API 23)](https://img.shields.io/badge/Android-6.0%2B%20%28API%2023%29-3DDC84?logo=android&logoColor=white)](https://docs.talsec.app/freerasp/freerasp/integration/android?utm_source=github) [![iOS 13+](https://img.shields.io/badge/iOS-13%2B-000000?logo=apple&logoColor=white)](https://docs.talsec.app/freerasp/freerasp/integration/ios?utm_source=github) ![GitHub](https://img.shields.io/github/license/talsec/Free-RASP-Community) ![GitHub](https://img.shields.io/github/last-commit/talsec/Free-RASP-Community) ![Publisher](https://img.shields.io/pub/publisher/freerasp)
+
+[<img src="https://assets.42matters.com/badges/2024/04/rising-star.svg?m=04" width="100"/>](https://42matters.com/sdk-analysis/top-security-and-privacy-sdks#talsec)
 
 # freeRASP
 In-App protection is a mobile security technology that allows mobile applications to check the security state of the environment they run within, actively counteract attack attempts, and control the integrity of the app. Such technology is also called RASP (Runtime App Self Protection) or App Shielding.
@@ -13,80 +21,222 @@ freeRASP is a mobile in-app threat detection and security monitoring SDK. It aim
 
 :loudspeaker: [The official documentation has been moved to a new location. You can now find it here](https://docs.talsec.app/docs-and-articles-portal?utm_source=github). :loudspeaker:
 
-# Overview
+## Overview
 The freeRASP is a lightweight and easy-to-integrate security library designed to protect apps from potential  threats during their runtime. It contains multiple security checks, each aimed to cover a possible attack vector to ensure a high level of application security. Among other options, it is able to detect reverse engineering, repackaging or cloning attempts, and running in an unsafe OS environment. Freely available for iOS and Android, and compatible with Flutter, Capacitor, Cordova, React Native, Kotlin Multiplatform, Unity, and Unreal Engine.
-
-You can check platform-specific submodules for the installation guide and specific details down below:
-* [Flutter](https://github.com/talsec/Free-RASP-Flutter) ([pub.dev package](https://pub.dev/packages/freerasp))
-* [Capacitor](https://github.com/talsec/Free-RASP-Capacitor)
-* [React Native](https://github.com/talsec/Free-RASP-ReactNative)
-* [Cordova](https://github.com/talsec/Free-RASP-Cordova)
-* [Android](https://github.com/talsec/Free-RASP-Android)
-* [iOS](https://github.com/talsec/Free-RASP-iOS)
-* [Kotlin Multiplatform](https://github.com/talsec/Free-RASP-KMP)
-* [Unity](https://github.com/talsec/Free-RASP-Unity-POC)
-* [Unreal Engine](https://github.com/talsec/Free-RASP-UnrealEngine-POC)
 
 ### Key advantages
 * Reactions to attacks and detected security threats via an API
 * Simple download and install with clear source code snippets
 * Insignificant effect on the app performance
 * Weekly security report via email indicating security status of devices and app integrity
-* Fulfills [OWASP MASVS V8: Resiliency Against Reverse Engineering Requirements](https://mobile-security.gitbook.io/masvs/security-requirements/0x15-v8-resiliency_against_reverse_engineering_requirements)
+* Fulfills [OWASP MASVS-RESILIENCE: Resilience Against Reverse Engineering and Tampering](https://mas.owasp.org/MASVS/11-MASVS-RESILIENCE/)
 
-##  :dart: Features
-freeRASP **provides threat detection and security monitoring** of potentially dangerous behavior,  including the following:
+## :iphone: Pick your platform
+You can check platform-specific submodules for the installation guide and specific details down below:
 
-:heavy_check_mark: Using rooted or jailbroken devices (e.g., su, Magisk, KernelSU, Shamiko, HideMyApplist, unc0ver, checkra1n, Dopamine)
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="visuals/readme/platforms/android.svg" width="44" alt="Android" /><br/>
+      <b>Android</b><br/>
+      <a href="https://docs.talsec.app/freerasp/freerasp/integration/android?utm_source=github"><b>Integration guide</b></a><br/>
+      <sub><a href="https://github.com/talsec/Free-RASP-Android/releases">Releases</a>, <a href="https://github.com/talsec/Free-RASP-Android/issues">Issues</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="visuals/readme/platforms/ios.svg" width="44" alt="iOS" /><br/>
+      <b>iOS</b><br/>
+      <a href="https://docs.talsec.app/freerasp/freerasp/integration/ios?utm_source=github"><b>Integration guide</b></a><br/>
+      <sub><a href="https://github.com/talsec/Free-RASP-iOS/releases">Releases</a>, <a href="https://github.com/talsec/Free-RASP-iOS/issues">Issues</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="visuals/readme/platforms/flutter.svg" width="44" alt="Flutter" /><br/>
+      <b>Flutter</b><br/>
+      <a href="https://docs.talsec.app/freerasp/freerasp/integration/flutter?utm_source=github"><b>Integration guide</b></a><br/>
+      <sub><a href="https://github.com/talsec/Free-RASP-Flutter/releases">Releases</a>, <a href="https://github.com/talsec/Free-RASP-Flutter/issues">Issues</a>, <a href="https://pub.dev/packages/freerasp">pub.dev</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="visuals/readme/platforms/react-native.svg" width="44" alt="React Native" /><br/>
+      <b>React Native</b> <sub>+ Expo</sub><br/>
+      <a href="https://docs.talsec.app/freerasp/freerasp/integration/react-native?utm_source=github"><b>Integration guide</b></a><br/>
+      <sub><a href="https://github.com/talsec/Free-RASP-ReactNative/releases">Releases</a>, <a href="https://github.com/talsec/Free-RASP-ReactNative/issues">Issues</a>, <a href="https://www.npmjs.com/package/freerasp-react-native">npm</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="visuals/readme/platforms/capacitor.svg" width="44" alt="Capacitor" /><br/>
+      <b>Capacitor</b><br/>
+      <a href="https://docs.talsec.app/freerasp/freerasp/integration/capacitor?utm_source=github"><b>Integration guide</b></a><br/>
+      <sub><a href="https://github.com/talsec/Free-RASP-Capacitor/releases">Releases</a>, <a href="https://github.com/talsec/Free-RASP-Capacitor/issues">Issues</a>, <a href="https://www.npmjs.com/package/capacitor-freerasp">npm</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="visuals/readme/platforms/cordova.svg" width="44" alt="Cordova" /><br/>
+      <b>Cordova</b><br/>
+      <a href="https://docs.talsec.app/freerasp/freerasp/integration/cordova?utm_source=github"><b>Integration guide</b></a><br/>
+      <sub><a href="https://github.com/talsec/Free-RASP-Cordova/releases">Releases</a>, <a href="https://github.com/talsec/Free-RASP-Cordova/issues">Issues</a>, <a href="https://www.npmjs.com/package/cordova-talsec-plugin-freerasp">npm</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="visuals/readme/platforms/kotlin-multiplatform.svg" width="44" alt="Kotlin Multiplatform" /><br/>
+      <b>Kotlin Multiplatform</b><br/>
+      <a href="https://docs.talsec.app/freerasp/freerasp/integration/kotlin-multiplatform?utm_source=github"><b>Integration guide</b></a><br/>
+      <sub><a href="https://github.com/talsec/Free-RASP-KMP/releases">Releases</a>, <a href="https://github.com/talsec/Free-RASP-KMP/issues">Issues</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="visuals/readme/platforms/unity.svg" width="44" alt="Unity" /><br/>
+      <b>Unity</b><br/>
+      <a href="https://docs.talsec.app/freerasp/freerasp/integration/unity?utm_source=github"><b>Integration guide</b></a><br/>
+      <sub><a href="https://github.com/talsec/Free-RASP-Unity-POC/releases">Releases</a>, <a href="https://github.com/talsec/Free-RASP-Unity-POC/issues">Issues</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="visuals/readme/platforms/unreal-engine.svg" width="44" alt="Unreal Engine" /><br/>
+      <b>Unreal Engine</b><br/>
+      <a href="https://docs.talsec.app/freerasp/freerasp/integration/unreal-engine?utm_source=github"><b>Integration guide</b></a><br/>
+      <sub><a href="https://github.com/talsec/Free-RASP-UnrealEngine-POC/releases">Releases</a>, <a href="https://github.com/talsec/Free-RASP-UnrealEngine-POC/issues">Issues</a></sub>
+    </td>
+  </tr>
+</table>
 
-:heavy_check_mark: Unlocked or compromised bootloader
+## :dart: What freeRASP detects
+freeRASP **provides threat detection and security monitoring** of potentially dangerous behavior, including the following:
 
-:heavy_check_mark: Reverse engineering attempts
+<table>
+  <thead>
+    <tr><th align="left">Threat</th><th>Android</th><th>iOS</th></tr>
+  </thead>
+  <tbody>
+    <tr><td colspan="3"><b>🔓 Compromised device</b></td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/detecting-rooted-or-jailbroken-devices?utm_source=github">Root / jailbreak</a><br/><sub>su, Magisk, KernelSU, Shamiko, HideMyApplist, unc0ver, checkra1n, Dopamine</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/bootloader-detection-android-only?utm_source=github">Unlocked bootloader</a><br/><sub>Unlocked or compromised bootloader</sub></td><td align="center">✅</td><td align="center">➖</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/secure-hardware-detection-keystore-keychain-secure-storage-check?utm_source=github">Missing secure hardware</a><br/><sub>No hardware-backed Keystore / Keychain</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/passcode?utm_source=github">No screen lock</a><br/><sub>Device without passcode</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td colspan="3"><b>🧪 Reverse engineering</b></td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/hook-detection?utm_source=github">Hooking frameworks</a><br/><sub>Frida, LSPosed, Xposed, Shadow</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/debugger-detection?utm_source=github">Debugger</a><br/><sub>Attached debuggers</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/emulator-detection?utm_source=github">Emulator / simulator</a><br/><sub>Running outside a real device</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/automation-detection-android-only?utm_source=github">UI automation</a><br/><sub>Appium and driven-input attacks</sub></td><td align="center">✅</td><td align="center">➖</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/missing-obfuscation-detection-android-devices-only?utm_source=github">Missing obfuscation</a><br/><sub>Release build shipped without obfuscation</sub></td><td align="center">✅</td><td align="center">➖</td></tr>
+    <tr><td colspan="3"><b>📦 App integrity &amp; distribution</b></td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/app-tampering-detection?utm_source=github">Tampering / repackaging</a><br/><sub>Modified, re-signed or cloned app</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/detecting-unofficial-installation?utm_source=github">Unofficial installation</a><br/><sub>Sideloaded or installed from an untrusted store</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/multi-instance-detection-android-devices-only?utm_source=github">Multi-instance</a><br/><sub>App cloned into parallel spaces</sub></td><td align="center">✅</td><td align="center">➖</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/app-data-migration-detection-formerly-device-binding?utm_source=github">App data migration</a><br/><sub>App data moved to another device</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td colspan="3"><b>🎭 Spoofing &amp; unsafe environment</b></td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/location-spoofing-detection-android-only?utm_source=github">Location spoofing</a><br/><sub>GPS mocking</sub></td><td align="center">✅</td><td align="center">➖</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/time-spoofing-detection?utm_source=github">Time spoofing</a><br/><sub>Manipulated device time</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/system-vpn-detection?utm_source=github">System VPN</a><br/><sub>Traffic routed through a VPN</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/unsecure-wifi-detection-android-only?utm_source=github">Unsecure Wi-Fi</a><br/><sub>Open or weakly secured networks</sub></td><td align="center">✅</td><td align="center">➖</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/developer-mode-detection-android-devices-only?utm_source=github">Developer mode</a> / <a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/adb-enabled-detection-android-devices-only?utm_source=github">ADB</a><br/><sub>Developer options or USB debugging enabled</sub></td><td align="center">✅</td><td align="center">➖</td></tr>
+    <tr><td colspan="3"><b>🔒 Data leakage &amp; user safety</b></td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/screen-capture?utm_source=github">Screen capture</a><br/><sub>Screenshots and screen recording, with optional blocking</sub></td><td align="center">✅</td><td align="center">✅</td></tr>
+    <tr><td><a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection/ongoing-call-detection-android-only?utm_source=github">Ongoing call</a><br/><sub>Active cellular or VoIP call, a common sign of phone scams</sub></td><td align="center">✅</td><td align="center">➖</td></tr>
+    <tr><td><a href="https://github.com/talsec/freeMalwareDetection">Malware &amp; suspicious apps</a><br/><sub>Blocklisted packages, hashes and risky permissions (<a href="#freemalwaredetection">freeMalwareDetection</a>)</sub></td><td align="center">✅</td><td align="center">➖</td></tr>
+  </tbody>
+</table>
 
-:heavy_check_mark: Running hooking frameworks (e.g., Frida, LSPosed, Xposed or Shadow)
+<sub>✅ supported · ➖ not applicable or not available on this platform. Details on every check: <a href="https://docs.talsec.app/freerasp/freerasp/wiki/threat-detection?utm_source=github">Threat detection wiki</a>.</sub>
 
-:heavy_check_mark: UI automation and driven-input attacks (e.g., Appium)
+Visit our [wiki](https://docs.talsec.app/freerasp/freerasp/wiki?utm_source=github) to learn more details about the performed checks and their importance for app security.
 
-:heavy_check_mark: Tampering or repackaging the  application
+## :gear: How it works
 
-:heavy_check_mark: Installing the app through untrusted methods/unofficial stores
+1. **[Add the SDK](https://docs.talsec.app/freerasp/freerasp/integration?utm_source=github)** and configure your package name or bundle ID, signing certificate and `watcherMail`.
+2. **freeRASP runs its checks** at startup and keeps watching while the app runs.
+3. **Your callbacks fire** when a threat is found, and your app decides how to respond.
 
-:heavy_check_mark: Detecting unsecured device environments (e.g., Developer Mode, enabled ADB)
+## :book: Documentation
 
-:heavy_check_mark: Preventing data leakage via screen capturing (e.g., Screenshots, Screen recording)
+The [freeRASP documentation](https://docs.talsec.app/freerasp/freerasp/introduction?utm_source=github) covers setup, configuration and every detection check. Start here:
 
-:heavy_check_mark: Identifying device spoofing attempts (e.g., Location/GPS mocking, Time manipulation)
+- **[Integration guide](https://docs.talsec.app/freerasp/freerasp/integration?utm_source=github)**: step-by-step setup for each supported platform.
+- **[What's new and changelog](https://docs.talsec.app/freerasp/freerasp/whats-new-and-changelog?utm_source=github)**: new features, improvements and fixes for every platform.
 
-:heavy_check_mark: Monitoring for suspicious network connections (e.g., System VPN, Unsecure Wi-Fi)
+<p align="center">
+  <img src="https://3557356308-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FQ2PxZTOjhquOxcxftTrm%2Fuploads%2FU1V9greYISfKr838T30j%2FFrame%202147223711%20(2).png?alt=media&token=5c4e9507-29b3-4980-868b-ef433c21c9ec" width="100%" alt="freeRASP workflow: the SDK runs checks inside your app, triggers your callbacks and sends diagnostic data to the Talsec Portal" />
+</p>
 
-Visit our [wiki](https://docs.talsec.app/freerasp/wiki?utm_source=github) to learn more details about the performed checks and their importance for app security.
+## :bar_chart: See every threat in the Talsec Portal
+Every freeRASP app gets a free dashboard at **[my.talsec.app](https://my.talsec.app/?utm_source=github)**. It shows threat counts over time, the most common attacks, device details and an activity log, and compares your app with global benchmarks. You also get a weekly security report by email.
+
+<p align="center">
+  <a href="https://docs.talsec.app/freerasp/freerasp/data-visualisation-portal?utm_source=github">
+    <img src="visuals/readme/in-action.png" width="100%" alt="Illustration: the Talsec Portal dashboard at my.talsec.app with the last day's top threats, next to a phone running an app with freeRASP that lists detected threats" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://docs.talsec.app/freerasp/freerasp/data-visualisation-portal?utm_source=github">
+    <img src="visuals/readme/portal-bento.png" width="100%" alt="Talsec Portal views: Security charts compared with the global average, Device Info with OS versions, screen lock, biometrics and keystore, and a real-time Activity Log of detected threats" />
+  </a>
+</p>
+
+<a id="freemalwaredetection"></a>
 
 ## :radioactive: freeMalwareDetection
 **freeMalwareDetection** is a powerful feature designed to enhance the security of your Android application by quickly and efficiently scanning for malicious or suspicious applications (e.g. Android malware) based on various blacklists and security policies. It helps to detect apps with suspicious package names, hashes, or potentially dangerous permissions.
 
 After the integration of freeRASP, make sure you visit the [freeMalwareDetection](https://github.com/talsec/freeMalwareDetection) repository to learn more about this feature!
 
-# :book: Discover the Official freeRASP Documentation
-Visit the [GitBook page](https://docs.talsec.app/freerasp?utm_source=github) for comprehensive and up-to-date guides, tutorials, and technical documentation specifically for freeRASP.
-Whether you're just starting out or looking for advanced tips to enhance your project, you'll find everything you need here.
+## :books: Learn mobile app security
+Popular guides from the [Talsec AppSec Articles](https://docs.talsec.app/appsec-articles?utm_source=github):
 
-:loudspeaker: [The official documentation has been moved to a new location. You can now find it here](https://docs.talsec.app/docs-and-articles-portal?utm_source=github). :loudspeaker:
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="https://docs.talsec.app/appsec-articles/articles/talsec-global-threat-report-2025?utm_source=github"><img src="https://1548930415-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNjTFXsqCLQ3RU2oA2uHC%2Fuploads%2F7tLJqWgudS6tUhouQ1oY%2FHow%20to%20Stop%20Bots%20Without%20CAPTCHA%20(1).png?alt=media&amp;token=d9bd3a53-8018-47d1-ba1c-17cee98ea2a4" width="400" alt="Talsec Global Threat Report 2025" /></a><br /><a href="https://docs.talsec.app/appsec-articles/articles/talsec-global-threat-report-2025?utm_source=github"><b>Talsec Global Threat Report 2025</b></a></td>
+    <td align="center" valign="top" width="50%"><a href="https://docs.talsec.app/appsec-articles/articles/how-attackers-exploit-play-integrity-api-and-where-appicrypt-fits-pt.-1-3?utm_source=github"><img src="https://1548930415-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNjTFXsqCLQ3RU2oA2uHC%2Fuploads%2F6MGakR1RuvipOGrKk9mu%2FHow%20Attackers%20Exploit%20Play%20Integrity%20API%20and%20Where%20AppiCrypt%20Fits.png?alt=media&amp;token=dc674b09-c619-47ff-ae01-25186f58884f" width="400" alt="How Attackers Exploit Play Integrity API and Where AppiCrypt Fits (Pt. 1/3)" /></a><br /><a href="https://docs.talsec.app/appsec-articles/articles/how-attackers-exploit-play-integrity-api-and-where-appicrypt-fits-pt.-1-3?utm_source=github"><b>How Attackers Exploit Play Integrity API and Where AppiCrypt Fits (Pt. 1/3)</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="https://docs.talsec.app/appsec-articles/articles/frida-hacking-and-protecting-mobile-apps?utm_source=github"><img src="https://1548930415-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNjTFXsqCLQ3RU2oA2uHC%2Fuploads%2FuvLd7KIzUzB7g1oECeCe%2Fdassad.png?alt=media&amp;token=f5e91bd0-eae7-4f82-b76f-2269fd152838" width="400" alt="Frida: Hacking and Protecting Mobile Apps" /></a><br /><a href="https://docs.talsec.app/appsec-articles/articles/frida-hacking-and-protecting-mobile-apps?utm_source=github"><b>Frida: Hacking and Protecting Mobile Apps</b></a></td>
+    <td align="center" valign="top" width="50%"><a href="https://docs.talsec.app/appsec-articles/articles/panel-engineers-vs.-reverse-engineers?utm_source=github"><img src="https://1548930415-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNjTFXsqCLQ3RU2oA2uHC%2Fuploads%2FiFfjk9mj6IoSJpnvWdBr%2FEngineers%20vs.%20Reverse%20Engineers.png?alt=media" width="400" alt="Panel: Engineers vs. Reverse Engineers" /></a><br /><a href="https://docs.talsec.app/appsec-articles/articles/panel-engineers-vs.-reverse-engineers?utm_source=github"><b>Panel: Engineers vs. Reverse Engineers</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="https://docs.talsec.app/appsec-articles/articles/obfuscation-of-mobile-apps?utm_source=github"><img src="https://1548930415-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNjTFXsqCLQ3RU2oA2uHC%2Fuploads%2Fdx9O5NY68ZQJe7lW05xk%2FObfuscation%20of%20Mobile%20Apps.png?alt=media&amp;token=8e43223d-65fe-4a63-9259-e392d4588cfb" width="400" alt="Obfuscation of Mobile Apps" /></a><br /><a href="https://docs.talsec.app/appsec-articles/articles/obfuscation-of-mobile-apps?utm_source=github"><b>Obfuscation of Mobile Apps</b></a></td>
+    <td align="center" valign="top" width="50%"><a href="https://docs.talsec.app/appsec-articles/articles/how-to-hack-and-protect-flutter-apps-simple-and-actionable-guide-pt.-1-3?utm_source=github"><img src="https://1548930415-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNjTFXsqCLQ3RU2oA2uHC%2Fuploads%2FzNYRhCipyvwwhtmzRtnU%2Fimage.png?alt=media&amp;token=8660701b-6476-488a-843c-1c4333cc2278" width="400" alt="How to Hack &amp; Protect Flutter Apps: Simple and Actionable Guide (Pt. 1/3)" /></a><br /><a href="https://docs.talsec.app/appsec-articles/articles/how-to-hack-and-protect-flutter-apps-simple-and-actionable-guide-pt.-1-3?utm_source=github"><b>How to Hack &amp; Protect Flutter Apps: Simple and Actionable Guide (Pt. 1/3)</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="https://docs.talsec.app/appsec-articles/articles/how-to-block-screenshots-screen-recording-and-remote-access-tools-in-android-and-ios-apps?utm_source=github"><img src="https://1548930415-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNjTFXsqCLQ3RU2oA2uHC%2Fuploads%2FVo3F07kKjx32t24WY0R7%2FRestrict%20installs%20(1).png?alt=media&amp;token=abfd018d-93f5-47f4-88d9-6c41a1f99d80" width="400" alt="How to Block Screenshots, Screen Recording, and Remote Access Tools in Android and iOS Apps" /></a><br /><a href="https://docs.talsec.app/appsec-articles/articles/how-to-block-screenshots-screen-recording-and-remote-access-tools-in-android-and-ios-apps?utm_source=github"><b>How to Block Screenshots, Screen Recording, and Remote Access Tools in Android and iOS Apps</b></a></td>
+    <td align="center" valign="top" width="50%"><a href="https://www.youtube.com/watch?v=fRWj2kEMpcI"><img src="visuals/readme/articles/talk-community-driven-security.jpg" width="400" alt="Watch on YouTube: Community-Driven Security as Collective Defense" /></a><br /><a href="https://www.youtube.com/watch?v=fRWj2kEMpcI"><b>▶ Community-Driven Security as Collective Defense</b></a><br /><sub>Tomáš Soukal, Talsec · Talsec Security Conf 2025</sub></td>
+  </tr>
+</table>
 
-## :link: Integration Guide
-For a seamless integration experience, follow the steps provided in the [Integration Guide](https://docs.talsec.app/freerasp/integration?utm_source=github). This guide offers detailed instructions to ensure a smooth and efficient process, no matter what platform you're working with.
+## :speech_balloon: Community
 
-Make sure to bookmark the page and stay updated :books: :sparkles:!
+Follow Talsec for news, research and talks. Have an idea? [Open an issue](https://github.com/talsec/Free-RASP-Community/issues/new?labels=enhancement) with the **enhancement** label.
 
-# :rocket: What's New and Changelog
-Stay informed and make the most of freeRASP by checking out [What's New and Changelog](https://docs.talsec.app/freerasp/whats-new-and-changelog?utm_source=github)! Here, you’ll discover the latest features, enhancements, and bug fixes we’ve implemented to improve your experience across all platforms, including Android, iOS, Flutter, React Native, Capacitor, Cordova, Kotlin Multiplatform, Unity and Unreal Engine.
+- [X (Twitter)](https://x.com/TalsecOfficial)
+- [LinkedIn](https://www.linkedin.com/company/talsec/)
+- [YouTube](https://www.youtube.com/@talsec)
 
-Don’t miss out on any updates and explore the changelog to see how we’re continually making freeRASP better for you!
+---
 
-# :sparkles: Enhancements
+<p align="center">
+  <a href="https://www.linkedin.com/in/sergiy-yak/"><img src="https://avatars.githubusercontent.com/u/85942457?v=4&s=128" width="64" height="64" alt="Sergiy Yakymchuk" /></a><br />
+  <a href="https://www.linkedin.com/in/sergiy-yak/"><b>Sergiy Yakymchuk</b></a><br />
+  <sub>CEO of Talsec</sub>
+</p>
 
-If you have any ideas for improvements, feel free to [raise an issue](https://github.com/talsec/Free-RASP-Community/issues) and mark it with an **enhancement** label. We track these enhancements using [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) to keep tasks organized and connected to relevant issues or pull requests.
+<!-- contributors:start -->
+<p align="center">
+<a href="https://github.com/tompsota" title="tompsota"><img src="https://avatars.githubusercontent.com/u/72520867?v=4&s=112" width="56" height="56" alt="tompsota" /></a>
+<a href="https://github.com/msikyna" title="msikyna"><img src="https://avatars.githubusercontent.com/u/118438675?v=4&s=112" width="56" height="56" alt="msikyna" /></a>
+<a href="https://github.com/yardexx" title="yardexx"><img src="https://avatars.githubusercontent.com/u/62177414?v=4&s=112" width="56" height="56" alt="yardexx" /></a>
+<a href="https://github.com/talsec-app" title="talsec-app"><img src="https://avatars.githubusercontent.com/u/85942314?v=4&s=112" width="56" height="56" alt="talsec-app" /></a>
+<a href="https://github.com/martinzigrai" title="martinzigrai"><img src="https://avatars.githubusercontent.com/u/102868889?v=4&s=112" width="56" height="56" alt="martinzigrai" /></a>
+<a href="https://github.com/SirionRazzer" title="SirionRazzer"><img src="https://avatars.githubusercontent.com/u/12099284?v=4&s=112" width="56" height="56" alt="SirionRazzer" /></a>
+<a href="https://github.com/mobilearmor" title="mobilearmor"><img src="https://avatars.githubusercontent.com/u/215639444?v=4&s=112" width="56" height="56" alt="mobilearmor" /></a>
+<a href="https://github.com/matussikyna" title="matussikyna"><img src="https://avatars.githubusercontent.com/u/76730604?v=4&s=112" width="56" height="56" alt="matussikyna" /></a>
+<a href="https://github.com/xprikryl2" title="xprikryl2"><img src="https://avatars.githubusercontent.com/u/14791624?v=4&s=112" width="56" height="56" alt="xprikryl2" /></a>
+<a href="https://github.com/Tomaandr" title="Tomaandr"><img src="https://avatars.githubusercontent.com/u/187758050?v=4&s=112" width="56" height="56" alt="Tomaandr" /></a>
+<a href="https://github.com/syakymchuk" title="syakymchuk"><img src="https://avatars.githubusercontent.com/u/85942457?v=4&s=112" width="56" height="56" alt="syakymchuk" /></a>
+<a href="https://github.com/oprikryl" title="oprikryl"><img src="https://avatars.githubusercontent.com/u/61005357?v=4&s=112" width="56" height="56" alt="oprikryl" /></a>
+<a href="https://github.com/Ahmad-Ayman" title="Ahmad-Ayman"><img src="https://avatars.githubusercontent.com/u/33450003?v=4&s=112" width="56" height="56" alt="Ahmad-Ayman" /></a>
+<a href="https://github.com/martinpristas" title="martinpristas"><img src="https://avatars.githubusercontent.com/u/10371182?v=4&s=112" width="56" height="56" alt="martinpristas" /></a>
+<a href="https://github.com/waj0" title="waj0"><img src="https://avatars.githubusercontent.com/u/3740527?v=4&s=112" width="56" height="56" alt="waj0" /></a>
+<a href="https://github.com/MatejBanas" title="MatejBanas"><img src="https://avatars.githubusercontent.com/u/44605101?v=4&s=112" width="56" height="56" alt="MatejBanas" /></a>
+</p>
+<!-- contributors:end -->
 
-You can check out the project board [here](https://github.com/orgs/talsec/projects/2).
+## :page_facing_up: License
+This project is provided as freemium software, i.e. there is a [fair usage policy](https://docs.talsec.app/freerasp/terms-of-service/fair-usage-policy-fup?utm_source=github) that imposes some limitations on the free usage. The SDK software consists of open-source and binary parts, which is the property of Talsec. The open-source part is licensed under the MIT License - see the LICENSE file for details.
 
-# :page_facing_up: License
-This project is provided as freemium software, i.e. there is a [fair usage policy](https://docs.talsec.app/freerasp/features-and-pricing-plans#plans-comparison?utm_source=github) that imposes some limitations on the free usage. The SDK software consists of open-source and binary parts, which is the property of Talsec. The open-source part is licensed under the MIT License - see the LICENSE file for details.
+<p align="center"><sub>Built by the <a href="https://www.talsec.app/?utm_source=github">Talsec</a> team</sub></p>
