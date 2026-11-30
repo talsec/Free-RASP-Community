@@ -1,0 +1,42 @@
+name: Update submodules
+
+on:
+  schedule:
+    - cron: '0 5 * * *' # daily, 05:00 UTC
+  workflow_dispatch:
+  repository_dispatch:
+    types: [platform-release]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-submodules
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Move submodules to the head of their tracked branch
+        shell: bash
+        run: |
+          git submodule update --init --remote --depth 1
+
+          if git diff --quiet --ignore-submodules=dirty; then
+            echo "All submodules are up to date."
+            exit 0
+          fi
+
+          body=""
+          while IFS= read -r p; do
+            old=$(git rev-parse --short "HEAD:$p")
+            new=$(git -C "$p" rev-parse --short HEAD)
+            body+="- $p: $old -> $new"$'\n'
+          done < <(git diff --name-only --ignore-submodules=dirty)
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -a -m "chore: update submodules to latest" -m "$body"
+          git push origin HEAD
