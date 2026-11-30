@@ -8,7 +8,7 @@
 	branch = master
 [submodule "Flutter"]
 	path = Flutter
-	url = https://github.com/talsec/Free-RASP-Flutter
+	url = https://github.com/talsec/Free-RASP-Flutter.git
 	branch = master
 [submodule "Cordova"]
 	path = Cordova
@@ -17,16 +17,20 @@
 [submodule "React Native"]
 	path = React Native
 	url = https://github.com/talsec/Free-RASP-ReactNative.git
-        branch = master
+	branch = master
 [submodule "Capacitor"]
 	path = Capacitor
-	url = git@github.com:talsec/Free-RASP-Capacitor.git
+	url = https://github.com/talsec/Free-RASP-Capacitor.git
+	branch = main
 [submodule "Kotlin Multiplatform"]
 	path = Kotlin Multiplatform
 	url = https://github.com/talsec/Free-RASP-KMP.git
+	branch = main
 [submodule "Unity"]
 	path = Unity
-	url = git@github.com:talsec/Free-RASP-Unity-POC.git
+	url = https://github.com/talsec/Free-RASP-Unity-POC.git
+	branch = main
 [submodule "Unreal Engine"]
 	path = Unreal Engine
-	url = git@github.com:talsec/Free-RASP-UnrealEngine-POC.git
+	url = https://github.com/talsec/Free-RASP-UnrealEngine-POC.git
+	branch = master
