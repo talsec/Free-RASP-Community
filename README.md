@@ -177,6 +177,13 @@ Every freeRASP app gets a free dashboard at **[my.talsec.app](https://my.talsec.
 
 After the integration of freeRASP, make sure you visit the [freeMalwareDetection](https://github.com/talsec/freeMalwareDetection) repository to learn more about this feature!
 
+<a id="freeappencryption"></a>
+
+## :lock: freeAppEncryption
+**freeAppEncryption** encrypts your app's code before you ship it. When someone reverse engineers your app with tools such as jadx or a Hermes decompiler, they find encrypted data instead of your app logic; your app itself runs as usual. **DEX Encryption** protects the classes of native Android apps (APK and AAB), and **Bundle Encryption** protects the Hermes JavaScript bundle of React Native apps on Android and iOS. The code is decrypted only at runtime, in memory, while freeRASP guards the app.
+
+Read the [freeAppEncryption documentation](https://docs.talsec.app/freerasp/freeappencryption?utm_source=github) to learn more.
+
 ## :books: Learn mobile app security
 Popular guides from the [Talsec AppSec Articles](https://docs.talsec.app/appsec-articles?utm_source=github):
 
